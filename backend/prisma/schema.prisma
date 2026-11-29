@@ -1,0 +1,597 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum SkillLevel {
+  Beginner
+  Intermediate
+  Advanced
+}
+
+enum CEFRLevel {
+  A1
+  A2
+  B1
+  B2
+  C1
+  C2
+}
+
+enum ClassificationStatus {
+  VERIFIED
+  ESTIMATED
+  UNCLASSIFIED
+}
+
+enum PronunciationScheme {
+  IPA
+  HIRAGANA
+  KATAKANA
+  KANJI
+  ROMAJI
+  SIMPLIFIED
+  PINYIN
+  HANGUL
+  ROMANIZATION
+  OTHER
+}
+
+enum QuizDifficulty {
+  Beginner
+  Intermediate
+  Advanced
+}
+
+enum LearningActivity {
+  VOCABULARY
+  FLASHCARDS
+  QUIZ
+  TOEIC
+  GRAMMAR
+  LISTENING
+  OTHER
+}
+
+model User {
+  id                      String                  @id @default(uuid()) @db.Uuid
+  email                   String                  @unique
+  passwordHash            String
+  createdAt               DateTime                @default(now())
+  updatedAt               DateTime                @updatedAt
+  profile                 UserProfile?
+  preferences             UserPreference?
+  languages               UserLanguage[]
+  authSessions            AuthSession[]
+  vocabularyItems         VocabularyItem[]
+  decks                   FlashcardDeck[]
+  quizzes                 Quiz[]
+  quizAttempts            QuizAttempt[]
+  sessions                LearningSession[]
+  notifications           Notification[]
+  notificationPreferences NotificationPreference?
+  legacyImport            LegacyImport?
+  passwordResetTokens     PasswordResetToken[]
+}
+
+model UserProfile {
+  userId    String   @id @db.Uuid
+  fullName  String
+  username  String?  @unique
+  avatarUrl String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Language {
+  code              String              @id
+  name              String
+  nativeName        String
+  isSupported       Boolean             @default(true)
+  contentAvailable  Boolean             @default(false)
+  createdAt         DateTime            @default(now())
+  nativePreferences UserPreference[]    @relation("NativeLanguage")
+  activePreferences UserPreference[]    @relation("ActiveLanguage")
+  meaningFor        VocabularyItem[]    @relation("MeaningLanguage")
+  enrollments       UserLanguage[]
+  vocabularyItems   VocabularyItem[]
+  examples          VocabularyExample[]
+  flashcardDecks    FlashcardDeck[]
+  quizzes           Quiz[]
+  learningSessions  LearningSession[]
+  learningGoals     LearningGoal[]
+}
+
+model UserPreference {
+  userId                   String   @id @db.Uuid
+  nativeLanguageCode       String   @default("vi")
+  activeLanguageCode       String   @default("en")
+  interfaceLanguageCode    String   @default("en")
+  dailyGoalWords           Int      @default(20)
+  dailyGoalMinutes         Int      @default(20)
+  theme                    String   @default("system")
+  topics                   String[] @default([])
+  reminderEnabled          Boolean  @default(false)
+  reminderTime             String   @default("19:00")
+  weeklyReport             Boolean  @default(true)
+  achievementNotifications Boolean  @default(true)
+  emailNotifications       Boolean  @default(false)
+  createdAt                DateTime @default(now())
+  updatedAt                DateTime @updatedAt
+  user                     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  nativeLanguage           Language @relation("NativeLanguage", fields: [nativeLanguageCode], references: [code], onDelete: Restrict)
+  activeLanguage           Language @relation("ActiveLanguage", fields: [activeLanguageCode], references: [code], onDelete: Restrict)
+}
+
+model UserLanguage {
+  userId             String               @db.Uuid
+  languageCode       String
+  level              SkillLevel           @default(Beginner)
+  enrolledAt         DateTime             @default(now())
+  archivedAt         DateTime?
+  user               User                 @relation(fields: [userId], references: [id], onDelete: Cascade)
+  language           Language             @relation(fields: [languageCode], references: [code], onDelete: Restrict)
+  goals              LearningGoal[]
+  vocabularyProgress VocabularyProgress[]
+  flashcardProgress  FlashcardProgress[]
+  quizAttempts       QuizAttempt[]
+  sessions           LearningSession[]
+
+  @@id([userId, languageCode])
+  @@index([languageCode])
+}
+
+model LearningGoal {
+  id           String       @id @default(uuid()) @db.Uuid
+  userId       String       @db.Uuid
+  languageCode String
+  goalType     String
+  targetValue  Int
+  cadence      String       @default("daily")
+  startsAt     DateTime     @default(now())
+  endsAt       DateTime?
+  createdAt    DateTime     @default(now())
+  updatedAt    DateTime     @updatedAt
+  enrollment   UserLanguage @relation(fields: [userId, languageCode], references: [userId, languageCode], onDelete: Cascade)
+  language     Language     @relation(fields: [languageCode], references: [code], onDelete: Restrict)
+
+  @@index([userId, languageCode, cadence])
+}
+
+model VocabularyItem {
+  id                  String                            @id @default(uuid()) @db.Uuid
+  languageCode        String
+  ownerId             String?                           @db.Uuid
+  sourceKey           String?                           @unique
+  word                String
+  normalizedWord      String
+  partOfSpeech        String?
+  meaning             String
+  meaningLanguageCode String
+  definition          String?
+  category            String?
+  topics              String[]                          @default([])
+  topicSources        Json?                             @db.JsonB
+  frequencyRank       Int?
+  frequencySourceName String?
+  frequencySourceUrl  String?
+  level               SkillLevel?
+  createdAt           DateTime                          @default(now())
+  updatedAt           DateTime                          @updatedAt
+  language            Language                          @relation(fields: [languageCode], references: [code], onDelete: Restrict)
+  meaningLanguage     Language                          @relation("MeaningLanguage", fields: [meaningLanguageCode], references: [code], onDelete: Restrict)
+  owner               User?                             @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  pronunciations      VocabularyPronunciation[]
+  examples            VocabularyExample[]
+  senses              VocabularySense[]
+  cefrClassifications VocabularyCefrClassification[]
+  examTagAssignments  VocabularyItemExamTagAssignment[]
+  progress            VocabularyProgress[]
+  cards               Flashcard[]
+
+  @@unique([id, languageCode])
+  @@unique([ownerId, languageCode, normalizedWord])
+  @@index([languageCode, word, id], map: "VocabularyItem_lang_word_id_idx")
+  @@index([languageCode, normalizedWord])
+  @@index([ownerId, languageCode])
+  @@index([languageCode, category])
+}
+
+model VocabularySense {
+  id                    String                                @id @default(uuid()) @db.Uuid
+  vocabularyItemId      String                                @db.Uuid
+  sourceEntryId         String
+  senseIndex            Int
+  partOfSpeech          String?
+  translation           String
+  englishGloss          String?
+  exampleSentence       String?
+  exampleTranslation    String?
+  sourceName            String
+  sourceUrl             String
+  sourceVersion         String
+  sourceLicense         String
+  translationProvider   String?
+  translationStatus     String
+  reviewStatus          String
+  sourceMetadata        Json                                  @db.JsonB
+  createdAt             DateTime                              @default(now())
+  vocabularyItem        VocabularyItem                        @relation(fields: [vocabularyItemId], references: [id], onDelete: Cascade)
+  cefrClassification    VocabularySenseCefrClassification?
+  domainClassifications VocabularySenseDomainClassification[]
+
+  @@unique([vocabularyItemId, sourceEntryId, senseIndex])
+  @@index([vocabularyItemId, sourceEntryId])
+  @@index([translation])
+}
+
+model VocabularySenseCefrClassification {
+  vocabularySenseId    String               @id @db.Uuid
+  cefrLevel            CEFRLevel?
+  classificationStatus ClassificationStatus @default(UNCLASSIFIED)
+  confidence           Float?
+  evidence             Json?                @db.JsonB
+  sourceName           String?
+  sourceUrl            String?
+  sourceVersion        String?
+  sourceLicense        String?
+  createdAt            DateTime             @default(now())
+  updatedAt            DateTime             @updatedAt
+  vocabularySense      VocabularySense      @relation(fields: [vocabularySenseId], references: [id], onDelete: Cascade)
+
+  @@index([cefrLevel, classificationStatus])
+}
+
+model VocabularyImportCheckpoint {
+  datasetKey         String    @id
+  sourceVersion      String
+  manifestHash       String
+  targetCount        Int
+  lastCompletedBatch Int       @default(-1)
+  processedHeadwords Int       @default(0)
+  senseRows          Int       @default(0)
+  status             String    @default("in_progress")
+  completedAt        DateTime?
+  createdAt          DateTime  @default(now())
+  updatedAt          DateTime  @updatedAt
+}
+
+model VocabularyCefrClassification {
+  id                   String               @id @default(uuid()) @db.Uuid
+  vocabularyItemId     String               @db.Uuid
+  partOfSpeech         String
+  cefrLevel            CEFRLevel?
+  classificationStatus ClassificationStatus @default(UNCLASSIFIED)
+  confidence           Float?
+  evidence             Json?                @db.JsonB
+  sourceName           String?
+  sourceUrl            String?
+  sourceVersion        String?
+  sourceLicense        String?
+  createdAt            DateTime             @default(now())
+  updatedAt            DateTime             @updatedAt
+  vocabularyItem       VocabularyItem       @relation(fields: [vocabularyItemId], references: [id], onDelete: Cascade)
+
+  @@unique([vocabularyItemId, partOfSpeech])
+  @@index([cefrLevel, classificationStatus])
+}
+
+model VocabularyDomain {
+  id                   String                                @id
+  slug                 String                                @unique
+  name                 String
+  parentId             String?
+  sortOrder            Int
+  createdAt            DateTime                              @default(now())
+  updatedAt            DateTime                              @updatedAt
+  parent               VocabularyDomain?                     @relation("VocabularyDomainTree", fields: [parentId], references: [id], onDelete: Restrict)
+  children             VocabularyDomain[]                    @relation("VocabularyDomainTree")
+  senseClassifications VocabularySenseDomainClassification[]
+
+  @@index([parentId, sortOrder])
+}
+
+model VocabularySenseDomainClassification {
+  vocabularySenseId    String               @db.Uuid
+  domainId             String
+  isPrimary            Boolean              @default(false)
+  classificationStatus ClassificationStatus
+  confidence           Float?
+  evidence             Json                 @db.JsonB
+  sourceName           String
+  sourceUrl            String
+  sourceVersion        String
+  sourceLicense        String
+  createdAt            DateTime             @default(now())
+  updatedAt            DateTime             @updatedAt
+  vocabularySense      VocabularySense      @relation(fields: [vocabularySenseId], references: [id], onDelete: Cascade)
+  domain               VocabularyDomain     @relation(fields: [domainId], references: [id], onDelete: Restrict)
+
+  @@id([vocabularySenseId, domainId])
+  @@index([domainId, classificationStatus])
+}
+
+enum VocabularyTagType {
+  EXAM
+  LEARNING
+}
+
+model VocabularyExamTag {
+  id          String                            @id
+  slug        String                            @unique
+  name        String
+  tagType     VocabularyTagType
+  description String
+  assignments VocabularyItemExamTagAssignment[]
+}
+
+model VocabularyItemExamTagAssignment {
+  vocabularyItemId     String               @db.Uuid
+  tagId                String
+  sourceName           String
+  sourceUrl            String
+  sourceVersion        String
+  sourceLicense        String
+  classificationStatus ClassificationStatus
+  confidence           Float?
+  evidence             Json                 @db.JsonB
+  createdAt            DateTime             @default(now())
+  updatedAt            DateTime             @updatedAt
+  vocabularyItem       VocabularyItem       @relation(fields: [vocabularyItemId], references: [id], onDelete: Cascade)
+  tag                  VocabularyExamTag    @relation(fields: [tagId], references: [id], onDelete: Restrict)
+
+  @@id([vocabularyItemId, tagId, sourceName, sourceVersion])
+  @@index([tagId, classificationStatus])
+}
+
+model VocabularyClassificationCheckpoint {
+  datasetKey     String    @id
+  sourceVersion  String
+  manifestHash   String
+  targetCount    Int
+  processedCount Int       @default(0)
+  status         String    @default("in_progress")
+  completedAt    DateTime?
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+}
+
+model VocabularyPronunciation {
+  id               String              @id @default(uuid()) @db.Uuid
+  vocabularyItemId String              @db.Uuid
+  scheme           PronunciationScheme
+  value            String
+  vocabularyItem   VocabularyItem      @relation(fields: [vocabularyItemId], references: [id], onDelete: Cascade)
+
+  @@unique([vocabularyItemId, scheme, value])
+}
+
+model VocabularyExample {
+  id                      String         @id @default(uuid()) @db.Uuid
+  vocabularyItemId        String         @db.Uuid
+  sentence                String
+  translation             String?
+  translationLanguageCode String?
+  createdAt               DateTime       @default(now())
+  vocabularyItem          VocabularyItem @relation(fields: [vocabularyItemId], references: [id], onDelete: Cascade)
+  translationLanguage     Language?      @relation(fields: [translationLanguageCode], references: [code], onDelete: SetNull)
+}
+
+model VocabularyProgress {
+  userId           String         @db.Uuid
+  languageCode     String
+  vocabularyItemId String         @db.Uuid
+  isLearned        Boolean        @default(false)
+  isFavorite       Boolean        @default(false)
+  reviewCount      Int            @default(0)
+  lastReviewedAt   DateTime?
+  learnedAt        DateTime?
+  createdAt        DateTime       @default(now())
+  updatedAt        DateTime       @updatedAt
+  enrollment       UserLanguage   @relation(fields: [userId, languageCode], references: [userId, languageCode], onDelete: Cascade)
+  vocabularyItem   VocabularyItem @relation(fields: [vocabularyItemId, languageCode], references: [id, languageCode], onDelete: Cascade)
+
+  @@id([userId, vocabularyItemId])
+  @@index([userId, languageCode, isLearned])
+  @@index([userId, languageCode, isLearned, learnedAt], map: "VocabularyProgress_user_lang_learned_at_idx")
+  @@index([userId, languageCode, isFavorite])
+}
+
+model FlashcardDeck {
+  id           String      @id @default(uuid()) @db.Uuid
+  ownerId      String      @db.Uuid
+  languageCode String
+  title        String
+  description  String?
+  createdAt    DateTime    @default(now())
+  updatedAt    DateTime    @updatedAt
+  owner        User        @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  language     Language    @relation(fields: [languageCode], references: [code], onDelete: Restrict)
+  cards        Flashcard[]
+
+  @@unique([id, languageCode])
+  @@index([ownerId, languageCode])
+}
+
+model Flashcard {
+  id               String              @id @default(uuid()) @db.Uuid
+  deckId           String              @db.Uuid
+  languageCode     String
+  vocabularyItemId String?             @db.Uuid
+  front            String
+  back             String
+  sortOrder        Int                 @default(0)
+  createdAt        DateTime            @default(now())
+  deck             FlashcardDeck       @relation(fields: [deckId, languageCode], references: [id, languageCode], onDelete: Cascade)
+  vocabularyItem   VocabularyItem?     @relation(fields: [vocabularyItemId, languageCode], references: [id, languageCode], onDelete: Restrict)
+  progress         FlashcardProgress[]
+
+  @@unique([id, languageCode])
+  @@index([deckId, sortOrder])
+}
+
+model FlashcardProgress {
+  userId         String       @db.Uuid
+  languageCode   String
+  flashcardId    String       @db.Uuid
+  dueAt          DateTime     @default(now())
+  intervalDays   Float        @default(0)
+  easeFactor     Float        @default(2.5)
+  repetitions    Int          @default(0)
+  lastKnown      Boolean?
+  lastReviewedAt DateTime?
+  enrollment     UserLanguage @relation(fields: [userId, languageCode], references: [userId, languageCode], onDelete: Cascade)
+  flashcard      Flashcard    @relation(fields: [flashcardId, languageCode], references: [id, languageCode], onDelete: Cascade)
+
+  @@id([userId, flashcardId])
+  @@index([userId, languageCode, dueAt])
+}
+
+model Quiz {
+  id           String         @id @default(uuid()) @db.Uuid
+  languageCode String
+  ownerId      String?        @db.Uuid
+  title        String
+  description  String?
+  category     String
+  difficulty   QuizDifficulty @default(Beginner)
+  isPublished  Boolean        @default(false)
+  createdAt    DateTime       @default(now())
+  updatedAt    DateTime       @updatedAt
+  language     Language       @relation(fields: [languageCode], references: [code], onDelete: Restrict)
+  owner        User?          @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  questions    QuizQuestion[]
+  attempts     QuizAttempt[]
+
+  @@unique([id, languageCode])
+  @@index([languageCode, category, difficulty, isPublished])
+}
+
+model QuizQuestion {
+  id            String              @id @default(uuid()) @db.Uuid
+  quizId        String              @db.Uuid
+  languageCode  String
+  prompt        String
+  options       String[]
+  correctOption Int
+  explanation   String?
+  sortOrder     Int                 @default(0)
+  points        Int                 @default(1)
+  quiz          Quiz                @relation(fields: [quizId, languageCode], references: [id, languageCode], onDelete: Cascade)
+  answers       QuizAttemptAnswer[]
+
+  @@unique([id, languageCode])
+  @@index([quizId, sortOrder])
+}
+
+model QuizAttempt {
+  id           String              @id @default(uuid()) @db.Uuid
+  userId       String              @db.Uuid
+  quizId       String              @db.Uuid
+  languageCode String
+  score        Int
+  maxScore     Int
+  startedAt    DateTime            @default(now())
+  completedAt  DateTime            @default(now())
+  user         User                @relation(fields: [userId], references: [id], onDelete: Cascade)
+  enrollment   UserLanguage        @relation(fields: [userId, languageCode], references: [userId, languageCode], onDelete: Cascade)
+  quiz         Quiz                @relation(fields: [quizId, languageCode], references: [id, languageCode], onDelete: Restrict)
+  answers      QuizAttemptAnswer[]
+
+  @@unique([id, languageCode])
+  @@index([userId, languageCode, quizId], map: "QuizAttempt_user_lang_quiz_idx")
+  @@index([userId, languageCode, completedAt])
+}
+
+model QuizAttemptAnswer {
+  id             String       @id @default(uuid()) @db.Uuid
+  attemptId      String       @db.Uuid
+  questionId     String       @db.Uuid
+  languageCode   String
+  selectedOption Int?
+  isCorrect      Boolean
+  attempt        QuizAttempt  @relation(fields: [attemptId, languageCode], references: [id, languageCode], onDelete: Cascade)
+  question       QuizQuestion @relation(fields: [questionId, languageCode], references: [id, languageCode], onDelete: Restrict)
+
+  @@unique([attemptId, questionId])
+}
+
+model LearningSession {
+  id           String           @id @default(uuid()) @db.Uuid
+  userId       String           @db.Uuid
+  languageCode String
+  activity     LearningActivity
+  startedAt    DateTime         @default(now())
+  endedAt      DateTime?
+  durationSec  Int              @default(0)
+  score        Float?
+  user         User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  enrollment   UserLanguage     @relation(fields: [userId, languageCode], references: [userId, languageCode], onDelete: Cascade)
+  language     Language         @relation(fields: [languageCode], references: [code], onDelete: Restrict)
+
+  @@index([userId, languageCode, startedAt])
+}
+
+model Notification {
+  id        String    @id @default(uuid()) @db.Uuid
+  userId    String    @db.Uuid
+  type      String
+  title     String
+  body      String
+  readAt    DateTime?
+  createdAt DateTime  @default(now())
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
+
+model NotificationPreference {
+  userId            String   @id @db.Uuid
+  learningReminders Boolean  @default(false)
+  dailyGoals        Boolean  @default(true)
+  weeklyReports     Boolean  @default(true)
+  achievements      Boolean  @default(true)
+  email             Boolean  @default(false)
+  reminderTime      String   @default("19:00")
+  updatedAt         DateTime @updatedAt
+  user              User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model AuthSession {
+  id                        String    @id @default(uuid()) @db.Uuid
+  userId                    String    @db.Uuid
+  refreshTokenHash          String    @unique
+  sessionSecretHash         String?   @unique
+  previousRefreshTokenHashes String[]  @default([])
+  userAgent                 String?
+  ipAddress                 String?
+  expiresAt                 DateTime
+  revokedAt                 DateTime?
+  createdAt                 DateTime  @default(now())
+  user                      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, expiresAt])
+}
+
+model LegacyImport {
+  userId     String   @id @db.Uuid
+  importedAt DateTime @default(now())
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model PasswordResetToken {
+  id        String    @id @default(uuid()) @db.Uuid
+  userId    String    @db.Uuid
+  tokenHash String    @unique
+  expiresAt DateTime
+  usedAt    DateTime?
+  createdAt DateTime  @default(now())
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, expiresAt])
+}

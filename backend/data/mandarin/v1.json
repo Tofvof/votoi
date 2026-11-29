@@ -1,0 +1,2370 @@
+{
+  "sourceSha256": "1f0abd21982660b5fc2eff5eb3fbacbed2d9fe8f476af794dbed0d927ffb8187",
+  "hskSha256": "52d8e64ba65a6db4a38ea34302c6de5df53cdb5145254b25edcbf93b80676434",
+  "words": [
+    {
+      "word": "七",
+      "traditional": "七",
+      "pinyin": "qī",
+      "hsk": 1,
+      "senses": [
+        {
+          "translation": "Bảy.",
+          "pos": "num",
+          "page": "七",
+          "example": "七月",
+          "exampleTranslation": "tháng 7"
+        }
+      ]
+    },
+    {
+      "word": "中国",
+      "traditional": "中國",
+      "pinyin": "Zhōng guó",
+      "hsk": 1,
+      "senses": [
+        {
+          "translation": "Trung Quốc.",
+          "pos": "name",
+          "page": "中國"
+        }
+      ]
+    },
+    {
+      "word": "二",
+      "traditional": "二",
+      "pinyin": "èr",
+      "hsk": 1,
+      "senses": [
+        {
+          "translation": "Hai, số tự nhiên ngay sau số một.",
+          "pos": "num",
+          "page": "二"
+        },
+        {
+          "translation": "Hai lần, gấp đôi, đôi, cặp.",
+          "pos": "num",
+          "page": "二"
+        }
+      ]
+    },
+    {
+      "word": "做",
+      "traditional": "做",
+      "pinyin": "zuò",
+      "hsk": 1,
+      "senses": [
+        {
+          "translation": "Làm",
+          "pos": "unknown",
+          "page": "做",
+          "example": "你在做什麼？",
+          "exampleTranslation": "Bạn đang làm gì thế?"
+        }
+      ]
+    },
+    {
+      "word": "妈妈",
+      "traditional": "媽媽",
+      "pinyin": "mā ma",
+      "hsk": 1,
+      "senses": [
+        {
+          "translation": "(không trang trọng) Mẹ",
+          "pos": "noun",
+          "page": "媽媽"
+        }
+      ]
+    },
+    {
+      "word": "学习",
+      "traditional": "學習",
+      "pinyin": "xué xí",
+      "hsk": 1,
+      "senses": [
+        {
+          "translation": "học.",
+          "pos": "verb",
+          "page": "學習"
+        }
+      ]
+    },
+    {
+      "word": "小姐",
+      "traditional": "小姐",
+      "pinyin": "xiǎo jie",
+      "hsk": 1,
+      "senses": [
+        {
+          "translation": "Cô, chị (từ dùng để xưng hô với phụ nữ trẻ hoặc chưa lấy chồng).",
+          "pos": "noun",
+          "page": "小姐",
+          "example": "王小姐來了。",
+          "exampleTranslation": "Cô Vương đến rồi. / Cô Vương đang đến."
+        },
+        {
+          "translation": "Cô gái trẻ.",
+          "pos": "noun",
+          "page": "小姐"
+        },
+        {
+          "translation": "Tiểu thư.",
+          "pos": "noun",
+          "page": "小姐",
+          "example": "小姐的身子丫鬟的命"
+        },
+        {
+          "translation": "(lỗi thời hoặc từ lóng Trung Quốc đại lục) Gái mại dâm.",
+          "pos": "noun",
+          "page": "小姐"
+        }
+      ]
+    },
+    {
+      "word": "我",
+      "traditional": "我",
+      "pinyin": "wǒ",
+      "hsk": 1,
+      "senses": [
+        {
+          "translation": "Tôi, ta, tao.",
+          "pos": "pron",
+          "page": "我"
+        }
+      ]
+    },
+    {
+      "word": "汉语",
+      "traditional": "漢語",
+      "pinyin": "Hàn yǔ",
+      "hsk": 1,
+      "senses": [
+        {
+          "translation": "Hán ngữ; tiếng Trung Quốc.",
+          "pos": "noun",
+          "page": "漢語",
+          "example": "说蹩脚汉语",
+          "exampleTranslation": "to speak terrible Chinese"
+        }
+      ]
+    },
+    {
+      "word": "爱",
+      "traditional": "愛",
+      "pinyin": "ài",
+      "hsk": 1,
+      "senses": [
+        {
+          "translation": "Yêu.",
+          "pos": "verb",
+          "page": "爱"
+        }
+      ]
+    },
+    {
+      "word": "爸爸",
+      "traditional": "爸爸",
+      "pinyin": "bà ba",
+      "hsk": 1,
+      "senses": [
+        {
+          "translation": "Cha, ba, bố.",
+          "pos": "noun",
+          "page": "爸爸"
+        }
+      ]
+    },
+    {
+      "word": "睡觉",
+      "traditional": "睡覺",
+      "pinyin": "shuì jiào",
+      "hsk": 1,
+      "senses": [
+        {
+          "translation": "đi ngủ, ngủ",
+          "pos": "verb",
+          "page": "睡觉",
+          "example": "我去睡觉了"
+        }
+      ]
+    },
+    {
+      "word": "谢谢",
+      "traditional": "謝謝",
+      "pinyin": "xiè xie",
+      "hsk": 1,
+      "senses": [
+        {
+          "translation": "Cảm ơn.",
+          "pos": "intj",
+          "page": "謝謝"
+        }
+      ]
+    },
+    {
+      "word": "时间",
+      "traditional": "時間",
+      "pinyin": "shí jiān",
+      "hsk": 2,
+      "senses": [
+        {
+          "translation": "Thời gian.",
+          "pos": "noun",
+          "page": "時間"
+        }
+      ]
+    },
+    {
+      "word": "游泳",
+      "traditional": "游泳",
+      "pinyin": "yóu yǒng",
+      "hsk": 2,
+      "senses": [
+        {
+          "translation": "Bơi.",
+          "pos": "verb",
+          "page": "游泳"
+        },
+        {
+          "translation": "Bơi lội.",
+          "pos": "noun",
+          "page": "游泳"
+        }
+      ]
+    },
+    {
+      "word": "牛奶",
+      "traditional": "牛奶",
+      "pinyin": "niú nǎi",
+      "hsk": 2,
+      "senses": [
+        {
+          "translation": "Sữa bò.",
+          "pos": "noun",
+          "page": "牛奶"
+        },
+        {
+          "translation": "(Taishanese) Sữa đặc.",
+          "pos": "noun",
+          "page": "牛奶"
+        }
+      ]
+    },
+    {
+      "word": "自行车",
+      "traditional": "自行車",
+      "pinyin": "zì xíng chē",
+      "hsk": 2,
+      "senses": [
+        {
+          "translation": "Xe đạp",
+          "pos": "noun",
+          "page": "自行車",
+          "example": "不准停放自行车。",
+          "exampleTranslation": "Cấm đỗ xe đạp."
+        }
+      ]
+    },
+    {
+      "word": "西瓜",
+      "traditional": "西瓜",
+      "pinyin": "xī guā",
+      "hsk": 2,
+      "senses": [
+        {
+          "translation": "Dưa hấu.",
+          "pos": "noun",
+          "page": "西瓜"
+        }
+      ]
+    },
+    {
+      "word": "世界",
+      "traditional": "世界",
+      "pinyin": "shì jiè",
+      "hsk": 3,
+      "senses": [
+        {
+          "translation": "Thế giới.",
+          "pos": "noun",
+          "page": "世界",
+          "example": "世界地圖",
+          "exampleTranslation": "world map"
+        }
+      ]
+    },
+    {
+      "word": "伞",
+      "traditional": "傘",
+      "pinyin": "sǎn",
+      "hsk": 3,
+      "senses": [
+        {
+          "translation": "Cái ô, cái dù.",
+          "pos": "unknown",
+          "page": "傘",
+          "example": "雨伞",
+          "exampleTranslation": "cái ô"
+        }
+      ]
+    },
+    {
+      "word": "借",
+      "traditional": "借",
+      "pinyin": "jiè",
+      "hsk": 3,
+      "senses": [
+        {
+          "translation": "Mượn, vay.",
+          "pos": "unknown",
+          "page": "借",
+          "example": "我可以借你的書嗎？",
+          "exampleTranslation": "Tôi có thể mượn sách không?"
+        }
+      ]
+    },
+    {
+      "word": "像",
+      "traditional": "像",
+      "pinyin": "xiàng",
+      "hsk": 3,
+      "senses": [
+        {
+          "translation": "Giống, giống như",
+          "pos": "unknown",
+          "page": "像",
+          "example": "他像 他爸爸一样。"
+        }
+      ]
+    },
+    {
+      "word": "办公室",
+      "traditional": "辦公室",
+      "pinyin": "bàn gōng shì",
+      "hsk": 3,
+      "senses": [
+        {
+          "translation": "Văn phòng.",
+          "pos": "noun",
+          "page": "辦公室"
+        }
+      ]
+    },
+    {
+      "word": "国家",
+      "traditional": "國家",
+      "pinyin": "guó jiā",
+      "hsk": 3,
+      "senses": [
+        {
+          "translation": "Quốc gia.",
+          "pos": "noun",
+          "page": "國家"
+        },
+        {
+          "translation": "thủ đô (của một quốc gia)",
+          "pos": "noun",
+          "page": "國家"
+        }
+      ]
+    },
+    {
+      "word": "图书馆",
+      "traditional": "圖書館",
+      "pinyin": "tú shū guǎn",
+      "hsk": 3,
+      "senses": [
+        {
+          "translation": "Thư viện.",
+          "pos": "noun",
+          "page": "圖書館",
+          "example": "学生们通常以图书馆为家。",
+          "exampleTranslation": "Học sinh thường coi thư viện là ngôi nhà [thứ hai] [của họ]."
+        }
+      ]
+    },
+    {
+      "word": "太阳",
+      "traditional": "太陽",
+      "pinyin": "tài yang",
+      "hsk": 3,
+      "senses": [
+        {
+          "translation": "Mặt trời.",
+          "pos": "noun",
+          "page": "太陽"
+        },
+        {
+          "translation": "Ánh sáng mặt trời; ánh nắng.",
+          "pos": "noun",
+          "page": "太陽"
+        },
+        {
+          "translation": "(Quan thoại Tây Nam, Quảng Đông Quảng Tây, Cám, Mân Bắc, Mân Lôi Châu) Thái dương.",
+          "pos": "noun",
+          "page": "太陽"
+        }
+      ]
+    },
+    {
+      "word": "护照",
+      "traditional": "護照",
+      "pinyin": "hù zhào",
+      "hsk": 3,
+      "senses": [
+        {
+          "translation": "(đếm được) Hộ chiếu.",
+          "pos": "noun",
+          "page": "護照",
+          "example": "白本护照",
+          "exampleTranslation": "hộ chiếu trắng"
+        }
+      ]
+    },
+    {
+      "word": "新闻",
+      "traditional": "新聞",
+      "pinyin": "xīn wén",
+      "hsk": 3,
+      "senses": [
+        {
+          "translation": "(đếm được, không đếm được) Tin tức",
+          "pos": "noun",
+          "page": "新聞"
+        },
+        {
+          "translation": "(cổ xưa) Sự kiện gần đây.",
+          "pos": "noun",
+          "page": "新聞"
+        },
+        {
+          "translation": "(cổ xưa) Kiến thức mới.",
+          "pos": "noun",
+          "page": "新聞"
+        }
+      ]
+    },
+    {
+      "word": "游戏",
+      "traditional": "遊戲",
+      "pinyin": "yóu xì",
+      "hsk": 3,
+      "senses": [
+        {
+          "translation": "Trò chơi.",
+          "pos": "noun",
+          "page": "遊戲"
+        },
+        {
+          "translation": "(cụ thể) Trò chơi điện tử; trò chơi video.",
+          "pos": "noun",
+          "page": "遊戲",
+          "example": "游戏玩家",
+          "exampleTranslation": "người chơi trò chơi điện tử"
+        },
+        {
+          "translation": "Chơi, chơi đùa.",
+          "pos": "verb",
+          "page": "遊戲"
+        }
+      ]
+    },
+    {
+      "word": "照片",
+      "traditional": "照片",
+      "pinyin": "zhào piàn",
+      "hsk": 3,
+      "senses": [
+        {
+          "translation": "Bức ảnh.",
+          "pos": "noun",
+          "page": "照片"
+        }
+      ]
+    },
+    {
+      "word": "简单",
+      "traditional": "簡單",
+      "pinyin": "jiǎn dān",
+      "hsk": 3,
+      "senses": [
+        {
+          "translation": "đơn giản, dễ dàng.",
+          "pos": "adj",
+          "page": "簡單",
+          "example": "简单碳水化合物",
+          "exampleTranslation": "simple carbohydrate"
+        },
+        {
+          "translation": "(chủ yếu ở dạng phủ định) thông thường; bình thường.",
+          "pos": "adj",
+          "page": "簡單"
+        },
+        {
+          "translation": "cẩu thả; bất cẩn; sơ sài; tùy tiện; đơn giản hóa quá mức.",
+          "pos": "adj",
+          "page": "簡單"
+        }
+      ]
+    },
+    {
+      "word": "聪明",
+      "traditional": "聰明",
+      "pinyin": "cōng ming",
+      "hsk": 3,
+      "senses": [
+        {
+          "translation": "Thông minh, sáng dạ.",
+          "pos": "adj",
+          "page": "聰明"
+        }
+      ]
+    },
+    {
+      "word": "人民币",
+      "traditional": "人民幣",
+      "pinyin": "rén mín bì",
+      "hsk": 4,
+      "senses": [
+        {
+          "translation": "Nhân dân tệ.",
+          "pos": "noun",
+          "page": "人民幣"
+        }
+      ]
+    },
+    {
+      "word": "仔细",
+      "traditional": "仔細",
+      "pinyin": "zǐ xì",
+      "hsk": 4,
+      "senses": [
+        {
+          "translation": "Cẩn thận; chu đáo; tỉ mỉ.",
+          "pos": "adj",
+          "page": "仔細"
+        }
+      ]
+    },
+    {
+      "word": "原因",
+      "traditional": "原因",
+      "pinyin": "yuán yīn",
+      "hsk": 4,
+      "senses": [
+        {
+          "translation": "(đếm được) Nguyên nhân; lý do",
+          "pos": "noun",
+          "page": "原因",
+          "example": "原因分析",
+          "exampleTranslation": "Phân tích nguyên nhân."
+        }
+      ]
+    },
+    {
+      "word": "圆",
+      "traditional": "圓",
+      "pinyin": "yuán",
+      "hsk": 4,
+      "senses": [
+        {
+          "translation": "(toán học) Hình tròn.",
+          "pos": "unknown",
+          "page": "圓"
+        },
+        {
+          "translation": "Tròn, hình cầu.",
+          "pos": "unknown",
+          "page": "圓"
+        }
+      ]
+    },
+    {
+      "word": "安全",
+      "traditional": "安全",
+      "pinyin": "ān quán",
+      "hsk": 4,
+      "senses": [
+        {
+          "translation": "sự an toàn; sự an ninh, sự bảo vệ",
+          "pos": "noun",
+          "page": "安全"
+        },
+        {
+          "translation": "duy trì, bảo vệ",
+          "pos": "verb",
+          "page": "安全"
+        }
+      ]
+    },
+    {
+      "word": "报名",
+      "traditional": "報名",
+      "pinyin": "bào míng",
+      "hsk": 4,
+      "senses": [
+        {
+          "translation": "Báo danh, ghi danh, đăng ký (trong thi cử hay xin việc).",
+          "pos": "verb",
+          "page": "報名"
+        }
+      ]
+    },
+    {
+      "word": "民族",
+      "traditional": "民族",
+      "pinyin": "mín zú",
+      "hsk": 4,
+      "senses": [
+        {
+          "translation": "Dân tộc, chủng tộc.",
+          "pos": "noun",
+          "page": "民族"
+        }
+      ]
+    },
+    {
+      "word": "爱情",
+      "traditional": "愛情",
+      "pinyin": "ài qíng",
+      "hsk": 4,
+      "senses": [
+        {
+          "translation": "Tình yêu; ái tình.",
+          "pos": "noun",
+          "page": "愛情"
+        }
+      ]
+    },
+    {
+      "word": "皮肤",
+      "traditional": "皮膚",
+      "pinyin": "pí fū",
+      "hsk": 4,
+      "senses": [
+        {
+          "translation": "Da.",
+          "pos": "noun",
+          "page": "皮膚"
+        }
+      ]
+    },
+    {
+      "word": "盐",
+      "traditional": "鹽",
+      "pinyin": "yán",
+      "hsk": 4,
+      "senses": [
+        {
+          "translation": "Muối; dung dịch muối, đặc biệt là muối ăn.",
+          "pos": "unknown",
+          "page": "鹽",
+          "example": "盐放多了。",
+          "exampleTranslation": "Thêm quá nhiều muối."
+        },
+        {
+          "translation": "Muối.",
+          "pos": "unknown",
+          "page": "鹽"
+        },
+        {
+          "translation": "Thức ăn ngâm trong muối.",
+          "pos": "unknown",
+          "page": "鹽"
+        },
+        {
+          "translation": "Mồ hôi; sự sủi bọt của muối.",
+          "pos": "unknown",
+          "page": "鹽"
+        }
+      ]
+    },
+    {
+      "word": "讨论",
+      "traditional": "討論",
+      "pinyin": "tǎo lùn",
+      "hsk": 4,
+      "senses": [
+        {
+          "translation": "Thảo luận, bàn bạc.",
+          "pos": "verb",
+          "page": "討論",
+          "example": "你过来我们一起讨论吧。",
+          "exampleTranslation": "Bạn đến đây chúng ta cùng bàn bạc."
+        }
+      ]
+    },
+    {
+      "word": "词典",
+      "traditional": "詞典",
+      "pinyin": "cí diǎn",
+      "hsk": 4,
+      "senses": [
+        {
+          "translation": "Từ điển.",
+          "pos": "noun",
+          "page": "詞典"
+        }
+      ]
+    },
+    {
+      "word": "试",
+      "traditional": "試",
+      "pinyin": "shì",
+      "hsk": 4,
+      "senses": [
+        {
+          "translation": "Thử nghiệm, kiểm thử.",
+          "pos": "unknown",
+          "page": "試"
+        },
+        {
+          "translation": "Dùng thử; trải nghiệm.",
+          "pos": "unknown",
+          "page": "試"
+        },
+        {
+          "translation": "Kỳ thi.",
+          "pos": "unknown",
+          "page": "試"
+        },
+        {
+          "translation": "Nếm thử.",
+          "pos": "unknown",
+          "page": "試"
+        }
+      ]
+    },
+    {
+      "word": "诚实",
+      "traditional": "誠實",
+      "pinyin": "chéng shí",
+      "hsk": 4,
+      "senses": [
+        {
+          "translation": "Lương thiện; trung thực; thành thật; chân thật.",
+          "pos": "adj",
+          "page": "誠實"
+        },
+        {
+          "translation": "(Mân Nam) Thực ra; thực sự.",
+          "pos": "adv",
+          "page": "誠實"
+        }
+      ]
+    },
+    {
+      "word": "鼓励",
+      "traditional": "鼓勵",
+      "pinyin": "gǔ lì",
+      "hsk": 4,
+      "senses": [
+        {
+          "translation": "Động viên, cổ vũ, khuyến khích.",
+          "pos": "verb",
+          "page": "鼓勵"
+        }
+      ]
+    },
+    {
+      "word": "上当",
+      "traditional": "上當",
+      "pinyin": "shàng dàng",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Bị lừa, bị gạt, bị hố, bị chơi khăm.",
+          "pos": "verb",
+          "page": "上當"
+        }
+      ]
+    },
+    {
+      "word": "产品",
+      "traditional": "產品",
+      "pinyin": "chǎn pǐn",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Sản phẩm",
+          "pos": "noun",
+          "page": "產品"
+        }
+      ]
+    },
+    {
+      "word": "人类",
+      "traditional": "人類",
+      "pinyin": "rén lèi",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "con người; nhân loại",
+          "pos": "noun",
+          "page": "人類"
+        }
+      ]
+    },
+    {
+      "word": "信封",
+      "traditional": "信封",
+      "pinyin": "xìn fēng",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Bao thư, phong bì",
+          "pos": "noun",
+          "page": "信封"
+        }
+      ]
+    },
+    {
+      "word": "充满",
+      "traditional": "充滿",
+      "pinyin": "chōng mǎn",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Làm cho đầy lên.",
+          "pos": "verb",
+          "page": "充滿"
+        }
+      ]
+    },
+    {
+      "word": "公主",
+      "traditional": "公主",
+      "pinyin": "gōng zhǔ",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Công chúa; con gái vua.",
+          "pos": "noun",
+          "page": "公主"
+        }
+      ]
+    },
+    {
+      "word": "劳动",
+      "traditional": "勞動",
+      "pinyin": "láo dòng",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "lao động.",
+          "pos": "noun",
+          "page": "勞動",
+          "example": "热爱劳动",
+          "exampleTranslation": "yêu lao động"
+        },
+        {
+          "translation": "labor",
+          "pos": "noun",
+          "page": "勞動",
+          "example": "劳动仲裁",
+          "exampleTranslation": "trọng tài lao động"
+        },
+        {
+          "translation": "(cổ xưa) vận động chân tay.",
+          "pos": "verb",
+          "page": "勞動"
+        },
+        {
+          "translation": "(lịch sự, thông tục, lỗi thời) làm phiền ai đó; nhờ vả ai đó một cách lịch sự.",
+          "pos": "verb",
+          "page": "勞動"
+        }
+      ]
+    },
+    {
+      "word": "发达",
+      "traditional": "發達",
+      "pinyin": "fā dá",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "phát triển.",
+          "pos": "adj",
+          "page": "發達"
+        },
+        {
+          "translation": "trở nên giàu có; vươn lên nắm quyền và địa vị.",
+          "pos": "verb",
+          "page": "發達",
+          "example": "发达啦！",
+          "exampleTranslation": "Ta giàu rồi!"
+        }
+      ]
+    },
+    {
+      "word": "固体",
+      "traditional": "固體",
+      "pinyin": "gù tǐ",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Thể rắn, đặc.",
+          "pos": "noun",
+          "page": "固體",
+          "example": "固体状态",
+          "exampleTranslation": "Trạng thái thể rắn."
+        }
+      ]
+    },
+    {
+      "word": "地理",
+      "traditional": "地理",
+      "pinyin": "dì lǐ",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Địa lí.",
+          "pos": "noun",
+          "page": "地理"
+        }
+      ]
+    },
+    {
+      "word": "均匀",
+      "traditional": "均勻",
+      "pinyin": "jūn yún",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Ngang bằng; đồng dạng; đều đặn.",
+          "pos": "adj",
+          "page": "均勻"
+        }
+      ]
+    },
+    {
+      "word": "夜",
+      "traditional": "亱",
+      "pinyin": "yè",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Đêm.",
+          "pos": "noun",
+          "page": "夜",
+          "example": "夜來風雨聲，花落知多少？",
+          "exampleTranslation": "After one night of wind and showers, how many are the fallen flowers!"
+        },
+        {
+          "translation": "đêm muộn.",
+          "pos": "noun",
+          "page": "夜",
+          "example": "我呢排晚晚都好夜先返屋企。",
+          "exampleTranslation": "Dạo này tôi về nhà lúc đêm muộn."
+        },
+        {
+          "translation": "Loại từ cho số lượng đêm.",
+          "pos": "noun",
+          "page": "夜",
+          "example": "三天兩夜",
+          "exampleTranslation": "3 ngày 2 đêm"
+        },
+        {
+          "translation": "ca đêm; công việc về đêm.",
+          "pos": "noun",
+          "page": "夜"
+        }
+      ]
+    },
+    {
+      "word": "大象",
+      "traditional": "大象",
+      "pinyin": "dà xiàng",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "con voi.",
+          "pos": "noun",
+          "page": "大象"
+        }
+      ]
+    },
+    {
+      "word": "宣布",
+      "traditional": "宣布",
+      "pinyin": "xuān bù",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Tuyên bố.",
+          "pos": "verb",
+          "page": "宣布"
+        }
+      ]
+    },
+    {
+      "word": "幻想",
+      "traditional": "幻想",
+      "pinyin": "huàn xiǎng",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "ảo tưởng.",
+          "pos": "verb",
+          "page": "幻想"
+        }
+      ]
+    },
+    {
+      "word": "应付",
+      "traditional": "應付",
+      "pinyin": "yìng fu",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Ứng phó, đối phó.",
+          "pos": "verb",
+          "page": "應付"
+        },
+        {
+          "translation": "Xoay sở một việc gì đó.",
+          "pos": "verb",
+          "page": "應付"
+        },
+        {
+          "translation": "Chỉ làm cho có; làm qua loa.",
+          "pos": "verb",
+          "page": "應付"
+        },
+        {
+          "translation": "(thuộc ngữ) Có thể trả; bắt buộc phải trả.",
+          "pos": "adj",
+          "page": "應付"
+        }
+      ]
+    },
+    {
+      "word": "应用",
+      "traditional": "應用",
+      "pinyin": "yìng yòng",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Ứng dụng, sử dụng, áp dụng hoặc tận dụng.",
+          "pos": "verb",
+          "page": "應用"
+        },
+        {
+          "translation": "Ứng dụng; sử dụng.",
+          "pos": "noun",
+          "page": "應用"
+        },
+        {
+          "translation": "Ứng dụng (phần mềm).",
+          "pos": "noun",
+          "page": "應用"
+        },
+        {
+          "translation": "(thuộc ngữ) Tính ứng dụng; tính thực tiễn.",
+          "pos": "adj",
+          "page": "應用"
+        }
+      ]
+    },
+    {
+      "word": "总理",
+      "traditional": "總理",
+      "pinyin": "zǒng lǐ",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "thủ tướng.",
+          "pos": "noun",
+          "page": "總理"
+        }
+      ]
+    },
+    {
+      "word": "手套",
+      "traditional": "手套",
+      "pinyin": "shǒu tào",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Găng tay; bao tay",
+          "pos": "noun",
+          "page": "手套"
+        }
+      ]
+    },
+    {
+      "word": "手指",
+      "traditional": "手指",
+      "pinyin": "shǒu zhǐ",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "(giải phẫu học) Ngón tay.",
+          "pos": "noun",
+          "page": "手指",
+          "example": "交叉手指",
+          "exampleTranslation": "Bắt chéo ngón tay"
+        },
+        {
+          "translation": "(Quảng Châu Hồng Kông, không trang trọng) USB.",
+          "pos": "noun",
+          "page": "手指"
+        },
+        {
+          "translation": "(Coastal Min) Nhẫn đeo tay; nhẫn.",
+          "pos": "noun",
+          "page": "手指"
+        }
+      ]
+    },
+    {
+      "word": "拥抱",
+      "traditional": "擁抱",
+      "pinyin": "yōng bào",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Ôm ấp, ôm.",
+          "pos": "verb",
+          "page": "擁抱"
+        }
+      ]
+    },
+    {
+      "word": "接近",
+      "traditional": "接近",
+      "pinyin": "jiē jìn",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Tiếp cận.",
+          "pos": "verb",
+          "page": "接近"
+        }
+      ]
+    },
+    {
+      "word": "方案",
+      "traditional": "方案",
+      "pinyin": "fāng àn",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Phương án, đề án, kế hoạch.",
+          "pos": "noun",
+          "page": "方案"
+        },
+        {
+          "translation": "Quy tắc; quy định.",
+          "pos": "noun",
+          "page": "方案"
+        }
+      ]
+    },
+    {
+      "word": "明星",
+      "traditional": "明星",
+      "pinyin": "míng xīng",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Người nổi tiếng, minh tinh, sao.",
+          "pos": "noun",
+          "page": "明星"
+        }
+      ]
+    },
+    {
+      "word": "智慧",
+      "traditional": "智慧",
+      "pinyin": "zhì huì",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "trí thông minh, sự sáng suốt",
+          "pos": "noun",
+          "page": "智慧"
+        },
+        {
+          "translation": "(Phật giáo) Trí tuệ, tuệ giác.",
+          "pos": "noun",
+          "page": "智慧"
+        }
+      ]
+    },
+    {
+      "word": "梨",
+      "traditional": "梨",
+      "pinyin": "lí",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Lê",
+          "pos": "unknown",
+          "page": "梨"
+        },
+        {
+          "translation": "Tên họ: Họ Lê.",
+          "pos": "unknown",
+          "page": "梨"
+        }
+      ]
+    },
+    {
+      "word": "汽油",
+      "traditional": "汽油",
+      "pinyin": "qì yóu",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Dầu xăng; xăng.",
+          "pos": "noun",
+          "page": "汽油",
+          "example": "汽油添加劑",
+          "exampleTranslation": "Phụ gia xăng"
+        }
+      ]
+    },
+    {
+      "word": "注册",
+      "traditional": "註冊",
+      "pinyin": "zhù cè",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Đăng ký; làm thủ tục.",
+          "pos": "verb",
+          "page": "註冊"
+        }
+      ]
+    },
+    {
+      "word": "温柔",
+      "traditional": "溫柔",
+      "pinyin": "wēn róu",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Dịu dàng, ngọt ngào, tế nhị, nhẹ nhàng.",
+          "pos": "adj",
+          "page": "溫柔"
+        }
+      ]
+    },
+    {
+      "word": "灰尘",
+      "traditional": "灰塵",
+      "pinyin": "huī chén",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Bụi.",
+          "pos": "noun",
+          "page": "灰塵"
+        }
+      ]
+    },
+    {
+      "word": "玉米",
+      "traditional": "玉米",
+      "pinyin": "yù mǐ",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Ngô, bắp [từ thế kỷ 15].",
+          "pos": "noun",
+          "page": "玉米"
+        }
+      ]
+    },
+    {
+      "word": "王子",
+      "traditional": "王子",
+      "pinyin": "wáng zǐ",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Vương tử; hoàng tử, con trai của vua.",
+          "pos": "noun",
+          "page": "王子"
+        }
+      ]
+    },
+    {
+      "word": "珍惜",
+      "traditional": "珍惜",
+      "pinyin": "zhēn xī",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Trân trọng, quý trọng.",
+          "pos": "verb",
+          "page": "珍惜"
+        }
+      ]
+    },
+    {
+      "word": "病毒",
+      "traditional": "病毒",
+      "pinyin": "bìng dú",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "(y học) virus",
+          "pos": "noun",
+          "page": "病毒"
+        },
+        {
+          "translation": "(máy tính) virus.",
+          "pos": "noun",
+          "page": "病毒"
+        }
+      ]
+    },
+    {
+      "word": "皇帝",
+      "traditional": "皇帝",
+      "pinyin": "huáng dì",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Hoàng đế",
+          "pos": "noun",
+          "page": "皇帝"
+        },
+        {
+          "translation": "Một quân bài trong tarot.",
+          "pos": "noun",
+          "page": "皇帝"
+        }
+      ]
+    },
+    {
+      "word": "硬币",
+      "traditional": "硬幣",
+      "pinyin": "yìng bì",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "(đếm được) tiền xu",
+          "pos": "noun",
+          "page": "硬幣"
+        }
+      ]
+    },
+    {
+      "word": "礼拜天",
+      "traditional": "禮拜天",
+      "pinyin": "Lǐ bài tiān",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Chủ nhật",
+          "pos": "noun",
+          "page": "禮拜天"
+        }
+      ]
+    },
+    {
+      "word": "离婚",
+      "traditional": "離婚",
+      "pinyin": "lí hūn",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "(nội động từ) Ly hôn, ly dị.",
+          "pos": "verb",
+          "page": "離婚"
+        }
+      ]
+    },
+    {
+      "word": "紫",
+      "traditional": "紫",
+      "pinyin": "zǐ",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Màu tím, tía.",
+          "pos": "unknown",
+          "page": "紫"
+        },
+        {
+          "translation": "Tên họ",
+          "pos": "unknown",
+          "page": "紫"
+        }
+      ]
+    },
+    {
+      "word": "繁荣",
+      "traditional": "繁榮",
+      "pinyin": "fán róng",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Phồn vinh; phồn thịnh; phát triển mạnh.",
+          "pos": "adj",
+          "page": "繁榮"
+        },
+        {
+          "translation": "Làm cho phồn vinh; làm cho phồn thịnh; làm cho phát triển",
+          "pos": "verb",
+          "page": "繁榮",
+          "example": "繁荣文学艺术",
+          "exampleTranslation": "làm cho văn học, nghệ thuật phát triển."
+        }
+      ]
+    },
+    {
+      "word": "自信",
+      "traditional": "自信",
+      "pinyin": "zì xìn",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Tự tin; tin vào bản thân mình.",
+          "pos": "verb",
+          "page": "自信"
+        },
+        {
+          "translation": "Tự tin.",
+          "pos": "adj",
+          "page": "自信"
+        },
+        {
+          "translation": "Sự tự tin; lòng tự tin.",
+          "pos": "noun",
+          "page": "自信"
+        }
+      ]
+    },
+    {
+      "word": "自由",
+      "traditional": "自由",
+      "pinyin": "zì yóu",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "tự do.",
+          "pos": "adj",
+          "page": "自由",
+          "example": "我現在感覺很自由。",
+          "exampleTranslation": "Bây giờ tôi thấy rất tự do."
+        },
+        {
+          "translation": "(triết học) Tự do.",
+          "pos": "noun",
+          "page": "自由"
+        }
+      ]
+    },
+    {
+      "word": "解放",
+      "traditional": "解放",
+      "pinyin": "jiě fàng",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Phóng thích; giải phóng; thả tự do.",
+          "pos": "verb",
+          "page": "解放"
+        }
+      ]
+    },
+    {
+      "word": "谜语",
+      "traditional": "謎語",
+      "pinyin": "mí yǔ",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Câu đố.",
+          "pos": "noun",
+          "page": "謎語"
+        }
+      ]
+    },
+    {
+      "word": "赞成",
+      "traditional": "贊成",
+      "pinyin": "zàn chéng",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Tán thành, đồng ý.",
+          "pos": "verb",
+          "page": "贊成"
+        }
+      ]
+    },
+    {
+      "word": "退休",
+      "traditional": "退休",
+      "pinyin": "tuì xiū",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Nghỉ việc; nghỉ hưu.",
+          "pos": "verb",
+          "page": "退休"
+        }
+      ]
+    },
+    {
+      "word": "通常",
+      "traditional": "通常",
+      "pinyin": "tōng cháng",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Thông thường, thường có, thường gặp, thường thấy ở nhiều nơi.",
+          "pos": "adj",
+          "page": "通常"
+        }
+      ]
+    },
+    {
+      "word": "革命",
+      "traditional": "革命",
+      "pinyin": "gé mìng",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "khởi nghĩa; làm cách mạng.",
+          "pos": "verb",
+          "page": "革命"
+        },
+        {
+          "translation": "(nghĩa bóng) cách mạng hóa; thay đổi hoàn toàn.",
+          "pos": "verb",
+          "page": "革命"
+        },
+        {
+          "translation": "(cổ xưa) thay đổi triều đại, (v.d. thay đổi/tước bỏ thiên mệnh)",
+          "pos": "verb",
+          "page": "革命"
+        },
+        {
+          "translation": "Cuộc cách mạng.",
+          "pos": "noun",
+          "page": "革命",
+          "example": "以革命的名義",
+          "exampleTranslation": "nhân danh cách mạng"
+        },
+        {
+          "translation": "(thuộc ngữ) Mang tính cách mạng.",
+          "pos": "adj",
+          "page": "革命",
+          "example": "革命軍",
+          "exampleTranslation": "quân cách mạng"
+        }
+      ]
+    },
+    {
+      "word": "颗",
+      "traditional": "顆",
+      "pinyin": "kē",
+      "hsk": 5,
+      "senses": [
+        {
+          "translation": "Lượng từ, đếm vật hình tròn: hột, viên, hạt.",
+          "pos": "noun",
+          "page": "顆"
+        }
+      ]
+    },
+    {
+      "word": "中央",
+      "traditional": "中央",
+      "pinyin": "zhōng yāng",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "trung tâm (của tất cả các cạnh, đầu, bề mặt, v.v.); ở giữa (đường)",
+          "pos": "noun",
+          "page": "中央",
+          "example": "在球場中央",
+          "exampleTranslation": "ở giữa sân"
+        },
+        {
+          "translation": "chính quyền trung ương.",
+          "pos": "noun",
+          "page": "中央",
+          "example": "中央廣播電視塔",
+          "exampleTranslation": "Đài phát thanh và truyền hình trung ương"
+        },
+        {
+          "translation": "quân chủ; chính quyền phong kiến trung ương.",
+          "pos": "noun",
+          "page": "中央",
+          "example": "妄議中央",
+          "exampleTranslation": "đưa ra những nhận xét vô trách nhiệm về triều đình hoặc chính quyền trung ương"
+        },
+        {
+          "translation": "(thuộc ngữ) trung ương.",
+          "pos": "adj",
+          "page": "中央",
+          "example": "中央政府的權威受到削弱。",
+          "exampleTranslation": "Quyền lực của chính quyền trung ương đã suy yếu."
+        }
+      ]
+    },
+    {
+      "word": "主权",
+      "traditional": "主權",
+      "pinyin": "zhǔ quán",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "chủ quyền.",
+          "pos": "noun",
+          "page": "主權",
+          "example": "捍卫国家主权",
+          "exampleTranslation": "bảo vệ chủ quyền quốc gia"
+        }
+      ]
+    },
+    {
+      "word": "保卫",
+      "traditional": "保衛",
+      "pinyin": "bǎo wèi",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Bảo vệ.",
+          "pos": "verb",
+          "page": "保衛"
+        }
+      ]
+    },
+    {
+      "word": "保守",
+      "traditional": "保守",
+      "pinyin": "bǎo shǒu",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Giữ; bảo vệ.",
+          "pos": "verb",
+          "page": "保守"
+        },
+        {
+          "translation": "Bảo thủ.",
+          "pos": "adj",
+          "page": "保守"
+        }
+      ]
+    },
+    {
+      "word": "假使",
+      "traditional": "假使",
+      "pinyin": "jiǎ shǐ",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Nếu; giả sử.",
+          "pos": "conj",
+          "page": "假使"
+        }
+      ]
+    },
+    {
+      "word": "假设",
+      "traditional": "假設",
+      "pinyin": "jiǎ shè",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Đưa ra giả định; giả thuyết; giả thiết.",
+          "pos": "verb",
+          "page": "假設"
+        },
+        {
+          "translation": "Giả thuyết; phỏng định; giả thiết.",
+          "pos": "noun",
+          "page": "假設"
+        },
+        {
+          "translation": "Nếu; giả sử.",
+          "pos": "conj",
+          "page": "假設"
+        }
+      ]
+    },
+    {
+      "word": "光芒",
+      "traditional": "光芒",
+      "pinyin": "guāng máng",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "(văn học) Tia sáng",
+          "pos": "noun",
+          "page": "光芒",
+          "example": "光芒四射",
+          "exampleTranslation": "tia sáng tỏa ra mọi phía"
+        }
+      ]
+    },
+    {
+      "word": "动脉",
+      "traditional": "動脈",
+      "pinyin": "dòng mài",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Động mạch.",
+          "pos": "noun",
+          "page": "動脈"
+        }
+      ]
+    },
+    {
+      "word": "化石",
+      "traditional": "化石",
+      "pinyin": "huà shí",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Hóa thạch.",
+          "pos": "noun",
+          "page": "化石"
+        }
+      ]
+    },
+    {
+      "word": "半途而废",
+      "traditional": "半途而廢",
+      "pinyin": "bàn tú ér fèi",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Bỏ cuộc giữa chừng; không hoàn thành công việc.",
+          "pos": "phrase",
+          "page": "半途而廢"
+        }
+      ]
+    },
+    {
+      "word": "原理",
+      "traditional": "原理",
+      "pinyin": "yuán lǐ",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Nguyên lý, nguyên tắc.",
+          "pos": "noun",
+          "page": "原理"
+        }
+      ]
+    },
+    {
+      "word": "同胞",
+      "traditional": "同胞",
+      "pinyin": "tóng bāo",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Anh chị em ruột.",
+          "pos": "noun",
+          "page": "同胞"
+        },
+        {
+          "translation": "Đồng hương; đồng bào; người cùng sắc tộc, bao gồm cả người Hoa tại hải ngoại và các vùng lãnh thổ tranh chấp.",
+          "pos": "noun",
+          "page": "同胞"
+        }
+      ]
+    },
+    {
+      "word": "四肢",
+      "traditional": "四肢",
+      "pinyin": "sì zhī",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "tứ chi.",
+          "pos": "noun",
+          "page": "四肢",
+          "example": "四肢無力",
+          "exampleTranslation": "bị yếu ở tứ chi"
+        }
+      ]
+    },
+    {
+      "word": "回顾",
+      "traditional": "回顧",
+      "pinyin": "huí gù",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Hồi cố.",
+          "pos": "verb",
+          "page": "回顧"
+        }
+      ]
+    },
+    {
+      "word": "国防",
+      "traditional": "國防",
+      "pinyin": "guó fáng",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Quốc phòng.",
+          "pos": "noun",
+          "page": "國防"
+        }
+      ]
+    },
+    {
+      "word": "地质",
+      "traditional": "地質",
+      "pinyin": "dì zhì",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Đặc điểm địa chất.",
+          "pos": "noun",
+          "page": "地質"
+        },
+        {
+          "translation": "Địa chất học (khoa học nghiên cứu cấu trúc của trái đất)",
+          "pos": "noun",
+          "page": "地質"
+        }
+      ]
+    },
+    {
+      "word": "婴儿",
+      "traditional": "嬰兒",
+      "pinyin": "yīng ér",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Em bé, đứa trẻ mới đẻ",
+          "pos": "noun",
+          "page": "嬰兒"
+        }
+      ]
+    },
+    {
+      "word": "子弹",
+      "traditional": "子彈",
+      "pinyin": "zǐ dàn",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "(đếm được) Đạn",
+          "pos": "noun",
+          "page": "子彈"
+        }
+      ]
+    },
+    {
+      "word": "定义",
+      "traditional": "定義",
+      "pinyin": "dìng yì",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "định nghĩa.",
+          "pos": "noun",
+          "page": "定義"
+        }
+      ]
+    },
+    {
+      "word": "实施",
+      "traditional": "實施",
+      "pinyin": "shí shī",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Thực thi, thực hiện, áp dụng.",
+          "pos": "verb",
+          "page": "實施"
+        }
+      ]
+    },
+    {
+      "word": "岩石",
+      "traditional": "岩石",
+      "pinyin": "yán shí",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Đá.",
+          "pos": "noun",
+          "page": "岩石"
+        }
+      ]
+    },
+    {
+      "word": "布告",
+      "traditional": "佈告",
+      "pinyin": "bù gào",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Bố cáo.",
+          "pos": "verb",
+          "page": "布告"
+        }
+      ]
+    },
+    {
+      "word": "忠实",
+      "traditional": "忠實",
+      "pinyin": "zhōng shí",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "trung thực.",
+          "pos": "adj",
+          "page": "忠實"
+        }
+      ]
+    },
+    {
+      "word": "感染",
+      "traditional": "感染",
+      "pinyin": "gǎn rǎn",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "(y học) Truyền nhiễm, lây nhiễm.",
+          "pos": "verb",
+          "page": "感染"
+        },
+        {
+          "translation": "(máy tính, đối với virus máy tính) Lây nhiễm.",
+          "pos": "verb",
+          "page": "感染"
+        }
+      ]
+    },
+    {
+      "word": "指标",
+      "traditional": "指標",
+      "pinyin": "zhǐ biāo",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Chỉ tiêu, chỉ số.",
+          "pos": "noun",
+          "page": "指標"
+        },
+        {
+          "translation": "Mục tiêu.",
+          "pos": "noun",
+          "page": "指標"
+        }
+      ]
+    },
+    {
+      "word": "摘要",
+      "traditional": "摘要",
+      "pinyin": "zhāi yào",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Trích dẫn; tóm tắt.",
+          "pos": "noun",
+          "page": "摘要"
+        },
+        {
+          "translation": "Tóm tắt, kết luận.",
+          "pos": "verb",
+          "page": "摘要"
+        }
+      ]
+    },
+    {
+      "word": "无赖",
+      "traditional": "無賴",
+      "pinyin": "wú lài",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Vô lại, xấu xa, bất lương (không có lương tâm), bất hảo, du đãng, vô liêm sỉ, vô kỷ luật, đê tiện, thô lỗ, lỗ mãng, mất dạy, khốn nạn, hạ đẳng, cặn bã, lưu manh.",
+          "pos": "adj",
+          "page": "無賴"
+        }
+      ]
+    },
+    {
+      "word": "时事",
+      "traditional": "時事",
+      "pinyin": "shí shì",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Thời sự.",
+          "pos": "noun",
+          "page": "時事"
+        }
+      ]
+    },
+    {
+      "word": "智商",
+      "traditional": "智商",
+      "pinyin": "zhì shāng",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "chỉ số thông minh (IQ)",
+          "pos": "noun",
+          "page": "智商"
+        },
+        {
+          "translation": "(không trang trọng) trí thông minh; sự thông minh",
+          "pos": "noun",
+          "page": "智商",
+          "example": "就這智商，還出來混吶！",
+          "exampleTranslation": "Bạn thật dũng cảm khi cố gắng sống sót với một trí thông minh như thế! (mỉa mai)"
+        }
+      ]
+    },
+    {
+      "word": "柴油",
+      "traditional": "柴油",
+      "pinyin": "chái yóu",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Dầu diesel.",
+          "pos": "noun",
+          "page": "柴油"
+        }
+      ]
+    },
+    {
+      "word": "正月",
+      "traditional": "正月",
+      "pinyin": "Zhēng yuè",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "tháng Giêng; tháng đầu tiên trong Âm lịch.",
+          "pos": "noun",
+          "page": "正月",
+          "example": "正月季春元日乙丑：余畜孫書也擇其吉金以作鑄缶。",
+          "exampleTranslation": "Vào tháng thứ ba của mùa xuân, tức tháng Giêng: Tôi, người cháu trai sùng đạo, đã chọn kim loại tốt để đúc một cái bình đất nung."
+        },
+        {
+          "translation": "(Phúc Kiến Hạ Môn) mùng một đến mùng ba tháng Giêng theo Âm lịch.",
+          "pos": "noun",
+          "page": "正月"
+        },
+        {
+          "translation": "(lỗi thời) tháng Một.",
+          "pos": "noun",
+          "page": "正月"
+        }
+      ]
+    },
+    {
+      "word": "港湾",
+      "traditional": "港灣",
+      "pinyin": "gǎng wān",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "vịnh tự nhiên (có thể làm bến cảng)",
+          "pos": "noun",
+          "page": "港灣"
+        },
+        {
+          "translation": "bãi (khu vực được phân bổ hoặc đánh dấu riêng)",
+          "pos": "noun",
+          "page": "港灣",
+          "example": "停车港湾",
+          "exampleTranslation": "bãi đỗ xe"
+        }
+      ]
+    },
+    {
+      "word": "潮湿",
+      "traditional": "潮濕",
+      "pinyin": "cháo shī",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Ẩm, ẩm thấp, ẩm ướt.",
+          "pos": "adj",
+          "page": "潮濕"
+        }
+      ]
+    },
+    {
+      "word": "烘",
+      "traditional": "烘",
+      "pinyin": "hōng",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "(nghĩa đen) Nướng, rang.",
+          "pos": "unknown",
+          "page": "烘",
+          "example": "若向耶和華獻初熟之物爲素祭、要獻上烘了的禾穗子、就是軋了的新穗子、當作初熟之物的素祭．",
+          "exampleTranslation": "Nếu ngươi dùng hoa-quả đầu mùa đặng làm của-lễ chay tế Đức Giê-hô-va, thì phải bằng gié lúa rang, hột lúa mới tán ra,"
+        },
+        {
+          "translation": "(nghĩa đen) Sấy khô, hong.",
+          "pos": "unknown",
+          "page": "烘"
+        },
+        {
+          "translation": "(nghĩa bóng) Khởi xướng; phô trương; nhấn mạnh.",
+          "pos": "unknown",
+          "page": "烘"
+        },
+        {
+          "translation": "(Quảng Đông) Vết màu khác biệt, đặc biệt khi dính thứ khác vào.",
+          "pos": "unknown",
+          "page": "烘"
+        }
+      ]
+    },
+    {
+      "word": "爆炸",
+      "traditional": "爆炸",
+      "pinyin": "bào zhà",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Nổ, phát nổ, bùng nổ, vụ nổ , nổ tung.",
+          "pos": "verb",
+          "page": "爆炸"
+        }
+      ]
+    },
+    {
+      "word": "疾病",
+      "traditional": "疾病",
+      "pinyin": "jí bìng",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "bệnh tật; rối loạn.",
+          "pos": "noun",
+          "page": "疾病",
+          "example": "他年事已高，又被多種疾病困擾。",
+          "exampleTranslation": "Ông ấy đã cao tuổi và mắc nhiều bệnh."
+        }
+      ]
+    },
+    {
+      "word": "皱纹",
+      "traditional": "皺紋",
+      "pinyin": "zhòu wén",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Nếp nhăn.",
+          "pos": "noun",
+          "page": "皺紋"
+        }
+      ]
+    },
+    {
+      "word": "监狱",
+      "traditional": "監獄",
+      "pinyin": "jiān yù",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Nhà tù, nhà giam",
+          "pos": "noun",
+          "page": "監獄"
+        }
+      ]
+    },
+    {
+      "word": "立场",
+      "traditional": "立場",
+      "pinyin": "lì chǎng",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Quan điểm, điểm nhìn, lập trường.",
+          "pos": "noun",
+          "page": "立場"
+        }
+      ]
+    },
+    {
+      "word": "筹备",
+      "traditional": "籌備",
+      "pinyin": "chóu bèi",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Chuẩn bị.",
+          "pos": "verb",
+          "page": "籌備"
+        }
+      ]
+    },
+    {
+      "word": "粉色",
+      "traditional": "粉色",
+      "pinyin": "fěn sè",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Màu hồng.",
+          "pos": "noun",
+          "page": "粉色"
+        }
+      ]
+    },
+    {
+      "word": "统计",
+      "traditional": "統計",
+      "pinyin": "tǒng jì",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Thống kê.",
+          "pos": "noun",
+          "page": "統計"
+        }
+      ]
+    },
+    {
+      "word": "维修",
+      "traditional": "維修",
+      "pinyin": "wéi xiū",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Sửa chữa, bảo trì, bảo quản.",
+          "pos": "verb",
+          "page": "維修"
+        }
+      ]
+    },
+    {
+      "word": "美妙",
+      "traditional": "美妙",
+      "pinyin": "měi miào",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Rực rỡ, huy hoàng, đẹp đẽ.",
+          "pos": "adj",
+          "page": "美妙"
+        }
+      ]
+    },
+    {
+      "word": "蒸发",
+      "traditional": "蒸發",
+      "pinyin": "zhēng fā",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Bốc hơi.",
+          "pos": "verb",
+          "page": "蒸發"
+        }
+      ]
+    },
+    {
+      "word": "血压",
+      "traditional": "血壓",
+      "pinyin": "xuè yā",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Huyết áp.",
+          "pos": "noun",
+          "page": "血壓"
+        }
+      ]
+    },
+    {
+      "word": "衣裳",
+      "traditional": "衣裳",
+      "pinyin": "yī shang",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "(thông tục, thuộc phương ngữ) Quần áo, y phục; trang phục",
+          "pos": "noun",
+          "page": "衣裳"
+        }
+      ]
+    },
+    {
+      "word": "装备",
+      "traditional": "裝備",
+      "pinyin": "zhuāng bèi",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Trang bị.",
+          "pos": "verb",
+          "page": "裝備"
+        },
+        {
+          "translation": "Sự trang bị.",
+          "pos": "noun",
+          "page": "裝備"
+        }
+      ]
+    },
+    {
+      "word": "觉悟",
+      "traditional": "覺悟",
+      "pinyin": "jué wù",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Sự nhận thức.",
+          "pos": "noun",
+          "page": "覺悟"
+        },
+        {
+          "translation": "(Phật giáo) Giác ngộ.",
+          "pos": "noun",
+          "page": "覺悟"
+        }
+      ]
+    },
+    {
+      "word": "野蛮",
+      "traditional": "野蠻",
+      "pinyin": "yě mán",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "Dã man.",
+          "pos": "adj",
+          "page": "野蠻"
+        },
+        {
+          "translation": "Đáng sợ.",
+          "pos": "adj",
+          "page": "野蠻"
+        }
+      ]
+    },
+    {
+      "word": "颤抖",
+      "traditional": "顫抖",
+      "pinyin": "chàn dǒu",
+      "hsk": 6,
+      "senses": [
+        {
+          "translation": "(thường dùng cho người và động vật) run rẩy; run bần bật",
+          "pos": "verb",
+          "page": "顫抖"
+        }
+      ]
+    }
+  ]
+}

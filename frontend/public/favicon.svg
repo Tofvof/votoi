@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Dark navy background circle -->
+  <circle cx="16" cy="16" r="16" fill="#0a0e1f"/>
+  <!-- Electric purple "V" lettermark -->
+  <text
+    x="50%"
+    y="22"
+    text-anchor="middle"
+    font-family="system-ui, sans-serif"
+    font-size="18"
+    font-weight="800"
+    fill="#7b3fe4"
+  >V</text>
+</svg>

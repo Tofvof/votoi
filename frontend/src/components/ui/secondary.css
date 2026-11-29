@@ -1,0 +1,61 @@
+.study-heading {
+  display:flex; align-items:flex-end; justify-content:space-between; flex-wrap:wrap;
+  gap:1.2rem; padding:clamp(1.35rem,3vw,2.15rem); border-radius:1.5rem;
+  border:1px solid #c8e9df; background:linear-gradient(115deg,#eafbf0 0%,#f8fffb 65%,#eeefff 100%);
+  color:#211b37;
+}
+.study-heading-copy {min-width:0; flex:1 1 16rem}
+.study-heading-kicker {font-weight:700; color:#376a5b; font-size:.76rem; margin:0 0 .35rem}
+.study-heading h1,.account-panel h1 {margin:0; font-size:clamp(1.62rem,3.2vw,2.6rem); font-weight:800; line-height:1.18; letter-spacing:-.045em; color:#241e39}
+.study-heading-description,.account-panel header p {max-width:62ch; margin:.5rem 0 0; color:#53665f; font-size:.95rem; line-height:1.6}
+.study-heading-actions {display:flex; align-items:center; flex-wrap:wrap; gap:.55rem}
+.account-layout {display:grid; grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr); max-width:56rem; margin:clamp(1.5rem,6vh,5rem) auto; overflow:hidden; border:1px solid #d5e7df; border-radius:1.75rem; box-shadow:0 14px 44px #58476b0d; background:white}
+.account-art {position:relative; isolation:isolate; overflow:hidden; min-height:16rem; display:flex; align-items:center; justify-content:center; background:linear-gradient(155deg,#daf7e5,#f1fbf4 60%,#ddf5ed); border-right:1px solid #d3e7dc}
+.account-art::before,.account-art::after {position:absolute; content:""; z-index:-1; width:150%; height:30%; border-radius:50% 50% 0 0; bottom:-4%; left:-25%; transform:rotate(-11deg); background:#b5e9ce}
+.account-art::after {bottom:-12%; left:0; transform:rotate(12deg); background:#94dcc5}
+.account-art img {width:100%; height:auto; position:relative; margin-top:2rem}
+.account-brand {position:absolute; top:1.5rem; left:1.5rem; display:inline-flex; align-items:center; gap:.55rem; font-size:1.2rem; font-weight:850; color:#27223a; letter-spacing:.01em}
+.account-brand svg {color:#438c70}
+.account-panel {padding:clamp(1.4rem,4vw,3rem); display:flex; flex-direction:column; gap:1.6rem}
+.account-back,.account-recover,.account-footer a {display:inline-flex; align-items:center; gap:.4rem; color:#6746a0; font-weight:650; font-size:.85rem}
+.account-back {align-self:flex-start}
+.account-back:hover,.account-recover:hover,.account-footer a:hover {text-decoration:underline}
+.account-fields {display:grid; gap:1.04rem}
+.account-password {display:grid; gap:.45rem}
+.account-password label,.account-fields .votoi-label,.settings-workspace .votoi-label {font-size:.88rem; font-weight:650; color:#37324b}
+.account-password small {font-size:.78rem; color:#655e75}
+.password-control {position:relative}
+.password-control input {padding-right:3.2rem}
+.password-control button {position:absolute; right:.15rem; top:50%; transform:translateY(-50%); width:2.6rem; height:2.6rem; display:grid; place-items:center; border-radius:.8rem; color:#6c5a7e}
+.account-footer {border-top:1px solid #ebe8ef; margin:0; padding-top:1.1rem; color:#6a6478; font-size:.86rem}
+.account-recover {justify-self:end}
+.account-fields :is(.votoi-input,.votoi-select),.settings-workspace :is(.votoi-input,.votoi-select) {min-height:2.8rem; border:1px solid #d9d4e2; border-radius:.8rem; background:#fff; color:#302a3a}
+.account-fields :is(.votoi-input,.votoi-select):focus,.settings-workspace :is(.votoi-input,.votoi-select):focus {border-color:#8b6abb; outline:2px solid #d9cef2; outline-offset:1px}
+.account-fields .votoi-primary-button,.settings-workspace .votoi-primary-button {min-height:2.7rem; background:#7655af; color:white; border-radius:.8rem; font-weight:700}
+.account-fields .votoi-primary-button:hover,.settings-workspace .votoi-primary-button:hover {background:#604294}
+.settings-workspace {max-width:70rem;margin:0 auto;display:grid;gap:1.1rem}
+.settings-section {border:1px solid #e0dce9; background:white; border-radius:1.3rem; padding:clamp(1.2rem,3vw,2rem)}
+.settings-section form {min-width:0}
+.settings-section h2 {font-size:1.2rem;line-height:1.3;font-weight:750;color:#2f253e}
+.settings-section h3 {font-size:1rem;font-weight:700;color:#3b304a}
+.settings-workspace [role=tablist] {background:#f0edf6; border:1px solid #e3ddef; padding:.3rem; border-radius:1rem; justify-self:start; display:flex;max-width:100%}
+.settings-workspace [role=tab] {border-radius:.75rem;min-height:2.55rem;padding:.5rem 1.15rem;color:#635b70}
+.settings-workspace [role=tab][aria-selected=true] {background:#fff;box-shadow:0 2px 8px #57406e19;color:#674496}
+.settings-choices {display:grid;grid-template-columns:repeat(2,minmax(0,1fr)); gap:.7rem}
+.settings-choice {cursor:pointer;display:flex;align-items:center;gap:.65rem;min-height:3.2rem;padding:.7rem 1rem;border:1px solid #ded9e7;border-radius:1rem;color:#574d65;font-weight:600;font-size:.9rem;text-align:left}
+.settings-choice[aria-pressed=true] {color:#483366;background:#f1eafa;border-color:#b897dc}
+.settings-choice svg {margin-left:auto}
+.settings-goals {display:grid;gap:1rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.account-layout button:focus-visible,.account-layout a:focus-visible,.settings-workspace button:focus-visible,.settings-workspace summary:focus-visible {outline:3px solid #a088c7;outline-offset:2px}
+@media(max-width:760px) {
+.account-layout {grid-template-columns:1fr;max-width:33rem;margin:1rem auto}
+.account-art {min-height:5.4rem;max-height:6.8rem;justify-content:flex-end;border-right:0;border-bottom:1px solid #d3e7dc}
+.account-art img {height:7.3rem;width:auto;margin:.5rem .8rem 0}
+.account-brand {top:50%;transform:translateY(-50%)}
+.account-panel {gap:1.1rem}
+}
+@media(max-width:450px) {
+.settings-goals {grid-template-columns:1fr}
+.study-heading {padding:1.2rem}
+.settings-choice {padding:.6rem .7rem}
+}

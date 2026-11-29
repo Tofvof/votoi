@@ -1,0 +1,84 @@
+VOTOI ENGLISH-VIETNAMESE VOCABULARY DATA
+
+Dữ liệu từ điển: Từ điển Anh–Việt thichhoc.com (thichhoc-dict),
+giấy phép CC BY-SA 4.0.
+https://github.com/thichhoc-org/thichhoc-dict
+Nguồn gốc: WordNet 3.1 (Princeton), CMUdict (CMU), Wiktionary.
+[Đã chỉnh sửa dữ liệu.]
+
+Dictionary data: thichhoc.com English-Vietnamese Dictionary (thichhoc-dict),
+licensed under CC BY-SA 4.0. Upstream sources: WordNet 3.1 (Princeton),
+CMUdict (CMU), and Wiktionary. [Modified data.]
+
+The source data is redistributed under CC BY-SA 4.0. This VOTOI selection is
+modified by filtering and structuring the source senses and adding
+classification metadata. Adapted dictionary data must remain under CC BY-SA 4.0.
+
+WordNet 3.1 Copyright 2011 The Trustees of Princeton University. All rights
+reserved. https://wordnet.princeton.edu/
+
+CMUdict is copyright Carnegie Mellon University and is licensed under the
+BSD 2-Clause license. https://github.com/cmusphinx/cmudict
+
+Wiktionary content is licensed under CC BY-SA.
+https://www.wiktionary.org/
+
+The upstream data license also identifies these components:
+- wordfreq (rspeer/wordfreq), used upstream for frequency tiers:
+  https://github.com/rspeer/wordfreq
+- LemmInflect (bjascob/LemmInflect), used upstream to generate inflections:
+  https://github.com/bjascob/LemmInflect
+- Hunspell en_US (wooorm/dictionaries), used upstream for validation:
+  https://github.com/wooorm/dictionaries
+
+VOTOI does not import the wordfreq frequency tiers, generated inflections, or
+Hunspell validation wordlist. The upstream notice describes wordfreq and
+LemmInflect code as MIT-licensed but does not establish a separate license
+for wordfreq frequency data; VOTOI does not treat the code license as a data
+license. The upstream notice describes Hunspell en_US as tri-licensed
+LGPL/MPL/BSD; the wordlist is not redistributed by VOTOI.
+
+The following classification data is also licensed under CC BY-SA 4.0:
+- New General Service List (Browne, Culligan, and Phillips):
+  https://www.newgeneralservicelist.com/new-general-service-list
+- New General Service List - Graded Reader (Browne and Culligan):
+  https://www.newgeneralservicelist.com/ngsl-graded-reader
+- Business Service List (Browne and Culligan):
+  https://www.newgeneralservicelist.com/business-service-list
+- TOEIC Service List (Browne and Culligan):
+  https://www.newgeneralservicelist.com/toeic-service-list
+- New Academic Word List (Browne, Culligan, and Phillips):
+  https://www.newgeneralservicelist.com/new-academic-word-list
+
+Professional-domain classifications also use limited occupational context from
+the O*NET 31.0 Database, by the U.S. Department of Labor, Employment and
+Training Administration, licensed under CC BY 4.0:
+https://www.onetcenter.org/database.html
+https://creativecommons.org/licenses/by/4.0/
+VOTOI modified the source context by applying local sense-matching rules.
+The U.S. Department of Labor has not approved or endorsed these modifications.
+O*NET® is a trademark of the U.S. Department of Labor; the name is used here
+as an adjective.
+
+CEFR classification references:
+- CEFR-J Wordlist 1.6, Tono Laboratory, Tokyo University of Foreign Studies:
+  https://www.cefr-j.org/download.html
+  Copyright remains with its publisher; published terms permit research and
+  commercial use with citation. CEFR-J labels are not licensed as CC BY-SA.
+- Octanove Vocabulary Profile C1/C2 1.0, Open Language Profiles:
+  https://github.com/openlanguageprofiles/olp-en-cefrj/blob/d4e45b75b38f27b30dfc5c44d8c571aec7e7092f/octanove-vocabulary-profile-c1c2-1.0.csv
+  Licensed under CC BY-SA 4.0. Adapted Octanove-derived data must retain
+  attribution, identify changes, and be shared under CC BY-SA 4.0.
+
+CEFR labels are matched by exact headword and part of speech; conflicting
+labels remain unclassified. They are word/POS-level, not sense-level.
+Professional-domain classifications are local estimates based on individual
+English glosses or conservative Vietnamese-translation rules, with limited
+occupational context from O*NET 31.0, and are explicitly marked as estimates,
+not verified expert labels. Exam and learning
+tags represent list membership only: TOEIC Service List membership is not an
+ETS endorsement, and NAWL membership does not establish IELTS or TOEFL
+relevance. See DATA_ATTRIBUTION.md for full notices, terms, and methodology.
+
+Mandarin: Vietnamese Wiktionary contributors via Kaikki / Wiktextract; selected, reformatted text under CC BY-SA 4.0. https://vi.wiktionary.org/ https://kaikki.org/viwiktionary/ https://creativecommons.org/licenses/by-sa/4.0/
+HSK metadata: Complete HSK Vocabulary, Copyright (c) 2026 Yanis Zafirópulos. See backend/data/mandarin/HSK-LICENSE.txt.
