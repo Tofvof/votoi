@@ -73,5 +73,6 @@ jobs:
 
       - name: Build Backend Image
         run: docker build -t ghcr.io/tofvof/votoi-backend:ci ./backend
+
       - name: Push Backend Image
-	run: docker push ghcr.io/tofvof/votoi-backend:ci
+        run: docker push ghcr.io/tofvof/votoi-backend:ci
