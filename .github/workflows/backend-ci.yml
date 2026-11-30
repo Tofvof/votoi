@@ -1,4 +1,4 @@
-﻿name: Backend CI
+name: Backend CI
 
 on:
   push:
@@ -53,10 +53,25 @@ jobs:
       - run: npm run build
       - run: npm test
       - run: npm run test:integration
+
   build-and-push:
     needs: verify
     runs-on: ubuntu-latest
+    if: github.event_name == 'push'
+    permissions:
+      contents: read
+      packages: write
     steps:
       - uses: actions/checkout@v4
+
+      - name: Login to GHCR
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Build Backend Image
-        run: docker build -t votoi-backend:ci ./backend
+        run: docker build -t ghcr.io/tofvof/votoi-backend:ci ./backend
+      - name: Push Backend Image
+	run: docker push ghcr.io/tofvof/votoi-backend:ci
