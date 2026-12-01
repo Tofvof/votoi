@@ -39,3 +39,9 @@ coverage/
 # OS files
 .DS_Store
 Thumbs.db
+# Database backups
+backups/
+
+# Old Dockerfile versions
+Dockerfile.txt
+Dockerfile.v1
