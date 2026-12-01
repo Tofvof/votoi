@@ -72,7 +72,13 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Build Backend Image
-        run: docker build -t ghcr.io/tofvof/votoi-backend:ci ./backend
+        run: |
+          docker build \
+            -t ghcr.io/tofvof/votoi-backend:ci \
+            -t ghcr.io/tofvof/votoi-backend:${{ github.sha }} \
+            ./backend
 
       - name: Push Backend Image
-        run: docker push ghcr.io/tofvof/votoi-backend:ci
+        run: |
+          docker push ghcr.io/tofvof/votoi-backend:ci
+          docker push ghcr.io/tofvof/votoi-backend:${{ github.sha }}
