@@ -1,0 +1,38 @@
+name: VOTOI Production CI/CD
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency:
+  group: votoi-production
+  cancel-in-progress: false
+
+jobs:
+  backend:
+    uses: ./.github/workflows/backend-ci.yml
+
+  frontend:
+    uses: ./.github/workflows/frontend-ci.yml
+
+  deploy:
+    needs:
+      - backend
+      - frontend
+    if: github.ref == 'refs/heads/main'
+    runs-on: [self-hosted, Linux, X64, votoi-deploy]
+    environment: production
+    permissions:
+      contents: read
+    timeout-minutes: 10
+    steps:
+      - name: Deploy VOTOI
+        run: |
+          "$HOME/votoi/deploy.sh" \
+            "${{ github.sha }}" \
+            "${{ github.sha }}"

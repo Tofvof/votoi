@@ -1,7 +1,10 @@
 name: Frontend CI
 
 on:
+  workflow_call:
   push:
+    branches-ignore:
+      - main
     paths:
       - 'frontend/**'
       - '.github/workflows/frontend-ci.yml'
@@ -55,3 +58,4 @@ jobs:
          run: |
            docker push ghcr.io/tofvof/votoi-frontend:ci
            docker push ghcr.io/tofvof/votoi-frontend:${{ github.sha }}
+
