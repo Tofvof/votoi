@@ -45,7 +45,13 @@ jobs:
            password: ${{ secrets.GITHUB_TOKEN }}
        
        - name: Build Frontend Image
-         run: docker build -t ghcr.io/tofvof/votoi-frontend:ci ./frontend
+         run: |
+           docker build \
+             -t ghcr.io/tofvof/votoi-frontend:ci \
+             -t ghcr.io/tofvof/votoi-frontend:${{ github.sha }} \
+             ./frontend
+
        - name: Push Frontend Image
-         run: docker push ghcr.io/tofvof/votoi-frontend:ci
-       
+         run: |
+           docker push ghcr.io/tofvof/votoi-frontend:ci
+           docker push ghcr.io/tofvof/votoi-frontend:${{ github.sha }}
